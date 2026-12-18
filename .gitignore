@@ -1,0 +1,23 @@
+# 本地配置与敏感密钥（严禁提交到仓库）
+.env
+*.env
+!config.example.env
+config.local.*
+
+# 私有业务术语表（如包含公司/客户敏感信息时可本地忽略）
+# references/glossary.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
